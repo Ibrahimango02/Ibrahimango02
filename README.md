@@ -1,4 +1,4 @@
-# Ibrahīm Īssa
+# Ibrāhīm Īssā
 
 Software engineer building APIs, data pipelines, and LLM-powered systems in Python and TypeScript, interested in healthcare technology.
 
