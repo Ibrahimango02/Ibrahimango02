@@ -1,8 +1,7 @@
 # Ibrāhīm Īssā
 
 Machine learning engineer working on biomedical AI. B.Eng. Software
-Engineering (Co-op), McMaster University. Applying to graduate programs
-in computational biology and biomedical machine learning.
+Engineering (Co-op), McMaster University.
 
 ### Research interests
 
@@ -31,9 +30,7 @@ in computational biology and biomedical machine learning.
 | [Healthcare Intake Orchestration Workflow](https://github.com/Ibrahimango02/healthcare-referral-pipeline) | Python · Temporal · HL7 · FHIR · Anthropic API · AWS Lambda | Temporal workflow that ingests HL7/FHIR referrals, runs an LLM agent step to extract fields, validates results via AWS Lambda, and writes records to a FHIR server, with durable retries and clinician-review signals. |
 | [Multi-Agent Code Review Assistant](https://github.com/Ibrahimango02/Multi-Agent-Code-Review-Assistant) | Python · Google ADK · Gemini | Multi-agent LLM system that splits static analysis and code review across specialized agents. |
 
-Also: the [Al-Mahir Academy Portal](https://github.com/Ibrahimango02/almahir-portal),
-a Next.js and Supabase management portal for an online academy, and an
-[OpenCV chess bot](https://github.com/Ibrahimango02/OpenCV-Chess-Bot)
+Also: an [OpenCV chess bot](https://github.com/Ibrahimango02/OpenCV-Chess-Bot)
 that detects the board and classifies squares in real time.
 
 ### Education
