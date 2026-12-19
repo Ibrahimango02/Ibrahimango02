@@ -27,7 +27,7 @@ in computational biology and biomedical machine learning.
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| [Chest X-Ray Diagnostic Tool](https://github.com/Ibrahimango02/X-Ray-Assist) | Python · PyTorch · FastAPI · React · DICOM | Multi-label deep learning for thoracic pathology detection (atelectasis, pneumonia, pleural effusion, cardiomegaly), trained on 50,000+ radiographs from MIMIC-CXR and CheXpert, mean AUROC 0.85. Gradient-based attention maps give radiologists visual localization for review. Undergraduate capstone, supervised by Dr. Mehdi Moradi. |
+| [Chest X-Ray Diagnostic Tool](https://github.com/Ibrahimango02/X-Ray-Assist) | Python · PyTorch · FastAPI · React · DICOM | Multi-label thoracic pathology detection (atelectasis, pneumonia, pleural effusion, cardiomegaly) built on a pretrained TorchXRayVision DenseNet-121, trained on public datasets including MIMIC-CXR and CheXpert, with a published mean AUROC of 0.85 on these four conditions. Gradient-based attention maps give radiologists visual localization for review. Undergraduate capstone, supervised by Dr. Mehdi Moradi. |
 | [Healthcare Intake Orchestration Workflow](https://github.com/Ibrahimango02/healthcare-referral-pipeline) | Python · Temporal · HL7 · FHIR · Anthropic API · AWS Lambda | Temporal workflow that ingests HL7/FHIR referrals, runs an LLM agent step to extract fields, validates results via AWS Lambda, and writes records to a FHIR server, with durable retries and clinician-review signals. |
 | [Multi-Agent Code Review Assistant](https://github.com/Ibrahimango02/Multi-Agent-Code-Review-Assistant) | Python · Google ADK · Gemini | Multi-agent LLM system that splits static analysis and code review across specialized agents. |
 
