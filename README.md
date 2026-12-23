@@ -5,7 +5,7 @@ Engineering (Co-op), McMaster University.
 
 ### Research interests
 
-- Machine learning for biomedical data and disease diagnosis
+- Machine learning for biomedical data, disease diagnosis, and drug discovery
 - Medical image analysis (DICOM, radiology)
 - Biomedical LLMs and clinical information extraction
 - Trustworthy and interpretable machine learning for healthcare
