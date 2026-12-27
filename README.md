@@ -1,7 +1,7 @@
 # Ibrāhīm Īssā
 
 Machine learning engineer working on biomedical AI. B.Eng. Software
-Engineering (Co-op), McMaster University.
+Engineering, McMaster University.
 
 ### Research interests
 
